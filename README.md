@@ -12,7 +12,7 @@ I am a **Network Security & Administration student** focused on designing secure
 ---
 
 ### 🚀 Project Roadmap
-- [x] **Lab 01:** [OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine)](https://github.com)
+- [ ] **Lab 01:** [OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine)](https://github.com) *(In Progress)*
 - [ ] **Lab 02:** Issabel VoIP / IP-PBX Deployment & Hardening *(In Progress)*
 - [ ] **Lab 03:** Active Directory Domain & Group Policy Hardening *(Planned)*
 
