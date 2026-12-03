@@ -12,9 +12,9 @@ I am a **Network Security & Administration student** focused on designing secure
 ---
 
 ### 🚀 Project Roadmap
-- [ ] **Lab 01:** [OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine)](https://github.com/Loudjeina-Rabahi/opnsense-firewall-lab) *(In Progress)*
-- [ ] **Lab 02:** [Issabel VoIP / IP-PBX Deployment & Hardening](https://github.com/Loudjeina-Rabahi/issabel-voip-pbx-lab) *(In Progress)*
-- [x] **Lab 03:** [Penetration Testing & Security Labs: Hands-on vulnerability assessments, privilege escalation write-ups, and remediation guides (Kali Linux, Metasploitable 2, Nmap, SQLMap)](https://github.com/Loudjeina-Rabahi/pentesting-labs) *(Completed)*
+- [ ] **Lab 01:** OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/opnsense-firewall-lab) *(In Progress)*
+- [ ] **Lab 02:** Issabel VoIP / IP-PBX Deployment & Hardening👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/issabel-voip-pbx-lab) *(In Progress)*
+- [x] **Lab 03:** Penetration Testing & Security Labs: Hands-on vulnerability assessments, privilege escalation write-ups, and remediation guides (Kali Linux, Metasploitable 2, Nmap, SQLMap)👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/pentesting-labs) *(Completed)*
 - [ ] **Lab 04:** Active Directory Domain & Group Policy Hardening *(Planned)*
 
 ---
