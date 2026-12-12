@@ -5,8 +5,8 @@ I am a **Network Security & Administration student** focused on designing secure
 ---
 
 ### 🛠️ Core Skills & Tools
-* **Networking:** Routing & Switching, VLANs, Subnetting, Static Routing, DNS, DHCP
-* **Security:** Firewalls (OPNsense / pfSense), Stateful Policies, ACLs, Traffic Analysis (Wireshark)
+* **Networking:** Routing & Switching, VLANs, Inter-VLAN Routing, Rapid PVST+, LACP EtherChannel, HSRP, Subnetting, Static Routing, DNS, DHCP, Cisco Packet Tracer
+* **Security:** Firewalls (OPNsense / pfSense), Layer 2 Hardening (Port Security, DHCP Snooping, DAI, BPDU Guard), Stateful Policies, ACLs, Traffic Analysis (Wireshark)
 * **Systems & Virtualization:** VMware Workstation, Linux (Ubuntu/Debian), Windows Server / Active Directory, VoIP/PBX (Issabel)
 
 ---
@@ -16,6 +16,9 @@ I am a **Network Security & Administration student** focused on designing secure
 - [ ] **Lab 02:** Issabel VoIP / IP-PBX Deployment & Hardening👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/issabel-voip-pbx-lab) *(In Progress)*
 - [x] **Lab 03:** Penetration Testing & Security Labs: Hands-on vulnerability assessments, privilege escalation write-ups, and remediation guides (Kali Linux, Metasploitable 2, Nmap, SQLMap)👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/pentesting-labs) *(Completed)*
 - [ ] **Lab 04:** Active Directory Domain & Group Policy Hardening *(Planned)*
+- [x] **Lab 05:** Enterprise Layer 2 Switch Hardening & Attack Mitigation Lab (Cisco Packet Tracer) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/Layer-2-Security-Hardening-Lab) *(Completed)*
+- [ ] **Lab 06:** Enterprise Campus Network Redundancy & High Availability (HSRP, LACP, Rapid PVST+) *(In Progress)*
+
 
 ---
 
