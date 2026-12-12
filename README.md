@@ -18,6 +18,7 @@ I am a **Network Security & Administration student** focused on designing secure
 - [ ] **Lab 04:** Active Directory Domain & Group Policy Hardening *(Planned)*
 - [x] **Lab 05:** Enterprise Layer 2 Switch Hardening & Attack Mitigation Lab (Cisco Packet Tracer) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/Layer-2-Security-Hardening-Lab) *(Completed)*
 - [x] **Lab 06:** Enterprise Campus Network Redundancy & High Availability (HSRP, LACP, Rapid PVST+) 👉 [View Repository & Write-ups](https://github[DOT]com/Loudjeina-Rabahi/Enterprise-Campus-Network-Lab) *(Completed)*
+- [x] **Lab 07:** Enterprise Wireless LAN Controller & Dual-Stack DHCP Lab (WLC 2504, WPA2-Enterprise/RADIUS, IPv6) 👉 [View Repository & Write-ups](https://github[DOT]com/Loudjeina-Rabahi/Enterprise-Wireless-DualStack-Lab) *(Completed)*
 
 
 
