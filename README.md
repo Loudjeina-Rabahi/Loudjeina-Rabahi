@@ -17,7 +17,8 @@ I am a **Network Security & Administration student** focused on designing secure
 - [x] **Lab 03:** Penetration Testing & Security Labs: Hands-on vulnerability assessments, privilege escalation write-ups, and remediation guides (Kali Linux, Metasploitable 2, Nmap, SQLMap)👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/pentesting-labs) *(Completed)*
 - [ ] **Lab 04:** Active Directory Domain & Group Policy Hardening *(Planned)*
 - [x] **Lab 05:** Enterprise Layer 2 Switch Hardening & Attack Mitigation Lab (Cisco Packet Tracer) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/Layer-2-Security-Hardening-Lab) *(Completed)*
-- [ ] **Lab 06:** Enterprise Campus Network Redundancy & High Availability (HSRP, LACP, Rapid PVST+) *(In Progress)*
+- [x] **Lab 06:** Enterprise Campus Network Redundancy & High Availability (HSRP, LACP, Rapid PVST+) 👉 [View Repository & Write-ups](https://github[DOT]com/Loudjeina-Rabahi/Enterprise-Campus-Network-Lab) *(Completed)*
+
 
 
 ---
