@@ -25,5 +25,5 @@ I am a **Network Security & Administration student** focused on designing secure
 ---
 
 ### 📫 Connect With Me
-* **Email:** loulourab18012003@gmail.com
+* **Email:** loujaina18@gmail.com
 * **LinkedIn:** www.linkedin.com/in/loudjeina-rabahi-631089332
