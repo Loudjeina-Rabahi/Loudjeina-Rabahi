@@ -13,7 +13,7 @@ I am a **Network Security & Administration student** focused on designing secure
 
 ### 🚀 Project Roadmap
 - [x] **Lab 01:** OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/opnsense-firewall-lab) *(Completed)*
-- [ ] **Lab 02:** Issabel VoIP / IP-PBX Deployment & Hardening👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/issabel-voip-pbx-lab) *(In Progress)*
+- [x] **Lab 02:** Issabel VoIP / IP-PBX Deployment & PJSIP Configuration👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/issabel-voip-pbx-lab) *(Completed)*
 - [x] **Lab 03:** Penetration Testing & Security Labs: Hands-on vulnerability assessments, privilege escalation write-ups, and remediation guides (Kali Linux, Metasploitable 2, Nmap, SQLMap)👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/pentesting-labs) *(Completed)*
 - [x] Lab 04: Active Directory Domain & Group Policy Hardening (Windows Server 2022, PowerShell, MSFT Security Baselines) 👉 [View Repository & Write-ups](https://github.com/Loudjeina-Rabahi/active-directory-gpo-hardening.git) *(Completed)*
 
