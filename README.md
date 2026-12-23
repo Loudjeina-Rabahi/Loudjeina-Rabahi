@@ -6,7 +6,7 @@ I am a **Network Security & Administration student** focused on designing secure
 
 ### 🛠️ Core Skills & Tools
 * **Networking:** Routing & Switching, VLANs, Inter-VLAN Routing, Rapid PVST+, LACP EtherChannel, HSRP, Subnetting, Static Routing, DNS, DHCP, Cisco Packet Tracer
-* **Security:** Firewalls (OPNsense / pfSense), Layer 2 Hardening (Port Security, DHCP Snooping, DAI, BPDU Guard), Stateful Policies, ACLs, Traffic Analysis (Wireshark)
+* **Security:** Firewalls (OPNsense / pfSense), Layer 2 Hardening (Port Security, DHCP Snooping, DAI, BPDU Guard), Stateful Policies, ACLs, Traffic Analysis (Wireshark), ELK Stack / Winlogbeat
 * **Systems & Virtualization:** VMware Workstation, Linux (Ubuntu/Debian), Windows Server / Active Directory, VoIP/PBX (Issabel)
 
 ---
